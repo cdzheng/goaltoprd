@@ -1,0 +1,20 @@
+﻿{
+    "name":  "深色控制台",
+    "style":  "dark",
+    "version":  "1.0.0",
+    "sidebarWidth":  240,
+    "layout":  "sidebar-left",
+    "colors":  {
+                   "border":  "#30363d",
+                   "cardBg":  "#1a2736",
+                   "danger":  "#f85149",
+                   "textSecondary":  "#8b949e",
+                   "text":  "#c9d1d9",
+                   "success":  "#3fb950",
+                   "primary":  "#58a6ff",
+                   "warning":  "#d29922",
+                   "inputBg":  "#0d1117",
+                   "bg":  "#0f1923",
+                   "sidebarBg":  "#141e2b"
+               }
+}

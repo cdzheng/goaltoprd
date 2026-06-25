@@ -1,0 +1,61 @@
+﻿{
+  "_author": "zhengcandan",
+  "templates": {
+    "console-dark": {
+      "name": "深色控制台",
+      "version": "1.0.0",
+      "description": "深色主题后台控制台，适合安全运维、研发运维、基础设施管理类产品",
+      "keywords": ["安全", "运维", "监控", "威胁", "安全运营中心", "日志", "告警", "终端", "终端检测响应", "安全信息与事件管理"],
+      "layout": "sidebar-left",
+      "style": "dark",
+      "responsive": true,
+      "components": ["sidebar-nav", "data-table", "modal-dialog", "stat-cards", "status-badges", "search-filter", "svg-charts", "tabs-panel", "timeline", "form-builder"]
+    },
+    "enterprise-light": {
+      "name": "企业后台",
+      "version": "1.0.0",
+      "description": "浅色主题企业级后台管理系统，适合企业资源计划、客户关系管理、办公自动化、进销存等内部管理系统",
+      "keywords": ["管理", "企业", "后台", "办公自动化", "客户关系管理", "企业资源计划", "审批", "工单", "流程", "进销存", "人事"],
+      "layout": "sidebar-left",
+      "style": "light",
+      "responsive": true,
+      "components": ["sidebar-nav", "data-table", "modal-dialog", "stat-cards", "status-badges", "search-filter", "svg-charts", "tabs-panel", "form-builder", "tree-menu", "pagination"]
+    },
+    "data-dashboard": {
+      "name": "数据仪表盘",
+      "version": "1.0.0",
+      "description": "数据可视化仪表盘，适合商业智能、数据分析、报表、监控大盘类产品",
+      "keywords": ["数据", "分析", "报表", "图表", "商业智能", "统计", "大屏", "监控", "仪表盘", "看板"],
+      "layout": "top-nav",
+      "style": "dark",
+      "responsive": true,
+      "components": ["top-nav", "stat-cards", "svg-charts", "data-table", "filter-bar", "modal-dialog", "tabs-panel", "progress-bars", "heatmap-grid"]
+    },
+    "mobile-h5": {
+      "name": "移动端网页",
+      "version": "1.0.0",
+      "description": "移动端网页页面，适合面向消费者用户的小程序、应用内嵌网页、活动页面",
+      "keywords": ["小程序", "移动网页", "移动端", "消费者端", "用户", "商城", "点餐", "预约", "社区", "外卖", "打车"],
+      "layout": "tab-bar-bottom",
+      "style": "light",
+      "responsive": false,
+      "maxWidth": 414,
+      "components": ["bottom-tabs", "card-list", "modal-dialog", "search-bar", "form-builder", "status-badges", "swipe-actions", "img-carousel"]
+    },
+    "saas-modern": {
+      "name": "现代在线软件服务",
+      "version": "1.0.0",
+      "description": "现代在线软件服务产品风格，适合在线工具、协作平台、开发者工具、知识管理类产品",
+      "keywords": ["在线软件服务", "工具", "协作", "在线", "平台", "文档", "项目管理", "知识库", "接口", "开发"],
+      "layout": "sidebar-left",
+      "style": "light",
+      "responsive": true,
+      "components": ["sidebar-nav", "data-table", "modal-dialog", "stat-cards", "status-badges", "search-filter", "svg-charts", "tabs-panel", "form-builder", "inline-edit", "command-palette"]
+    }
+  },
+  "matchingRules": [
+    {"field": "businessType", "operator": "keyword_match", "source": "from_prd"},
+    {"field": "platform", "operator": "explicit", "source": "from_prd"},
+    {"field": "styleHint", "operator": "explicit", "source": "from_user"}
+  ]
+}

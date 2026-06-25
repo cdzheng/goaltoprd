@@ -1,0 +1,43 @@
+﻿<!-- console-dark scaffold -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{PROJECT_NAME}}</title>
+{{THEME_CSS}}
+</head>
+<body>
+<div class="app-layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">{{LOGO_TEXT}}</div>
+      <h1 class="app-name">{{PROJECT_NAME}}</h1>
+    </div>
+    <nav class="sidebar-nav" id="sidebar-nav">
+      {{SIDEBAR}}
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-info">
+        <div class="avatar">U</div>
+        <div class="user-meta">
+          <div class="user-name">分析师</div>
+          <div class="user-role">L3 高级</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <button class="menu-toggle" id="menu-toggle" onclick="toggleSidebar()">Menu</button>
+
+  <main class="main-content" id="main-content">
+    {{PAGES}}
+  </main>
+
+</div>
+
+{{MODALS}}
+{{COMPONENTS_JS}}
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿{
+    "name":  "企业后台",
+    "style":  "light",
+    "version":  "1.0.0",
+    "sidebarWidth":  240,
+    "layout":  "sidebar-left",
+    "colors":  {
+                   "border":  "#e5e7eb",
+                   "cardBg":  "#ffffff",
+                   "danger":  "#dc2626",
+                   "textSecondary":  "#6b7280",
+                   "text":  "#1f2937",
+                   "success":  "#16a34a",
+                   "primary":  "#2563eb",
+                   "warning":  "#d97706",
+                   "inputBg":  "#ffffff",
+                   "bg":  "#f6f8fb",
+                   "sidebarBg":  "#ffffff"
+               }
+}

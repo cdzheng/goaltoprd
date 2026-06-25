@@ -1,0 +1,20 @@
+﻿{
+    "name":  "现代 SaaS",
+    "style":  "light",
+    "version":  "1.0.0",
+    "sidebarWidth":  260,
+    "layout":  "sidebar-left",
+    "colors":  {
+                   "border":  "#e2e8f0",
+                   "cardBg":  "#ffffff",
+                   "danger":  "#ef4444",
+                   "textSecondary":  "#64748b",
+                   "text":  "#0f172a",
+                   "success":  "#10b981",
+                   "primary":  "#7c3aed",
+                   "warning":  "#f59e0b",
+                   "inputBg":  "#ffffff",
+                   "bg":  "#f8fafc",
+                   "sidebarBg":  "#ffffff"
+               }
+}

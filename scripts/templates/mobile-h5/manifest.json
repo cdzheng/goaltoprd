@@ -1,0 +1,19 @@
+﻿{
+    "maxWidth":  414,
+    "style":  "light",
+    "version":  "1.0.0",
+    "name":  "移动端 H5",
+    "colors":  {
+                   "border":  "#e9ecef",
+                   "cardBg":  "#ffffff",
+                   "danger":  "#dc3545",
+                   "textSecondary":  "#6c757d",
+                   "text":  "#212529",
+                   "success":  "#28a745",
+                   "primary":  "#ff6b35",
+                   "warning":  "#ffc107",
+                   "bg":  "#f8f9fa",
+                   "inputBg":  "#ffffff"
+               },
+    "layout":  "tab-bar-bottom"
+}
